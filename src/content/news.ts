@@ -27,9 +27,31 @@ export const newsCategories: Record<NewsCategory, { label: string; color: string
 };
 
 // The day the list was last reviewed, shown at the top of the page.
-export const newsReviewed = "2026-11-09";
+export const newsReviewed = "2026-11-30";
 
 export const news: NewsItem[] = [
+  {
+    date: "2026-11-25",
+    category: "ideas",
+    title: "Anthropic details how it used a live API as the test oracle for a Rust migration",
+    summary:
+      "Anthropic describes moving its Messages API from Python to Rust with help from Claude agents, using the existing production API as the reference for what “correct” means because tests alone did not cover real-world behavior. Anthropic reports the Rust version uses about 70% less CPU per request and cuts median time to first token by about 20%. The lesson for builders: when generating code is easy, a trustworthy way to verify it is the hard part.",
+    source: "Anthropic",
+    url: "https://www.anthropic.com/research/migrating-api-to-rust",
+    image: "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg",
+    learn: { course: "agents-fundamentals", lesson: "evaluating-agents" },
+  },
+  {
+    date: "2026-11-24",
+    category: "ideas",
+    title: "Google DeepMind releases a benchmark for everyday reliability",
+    summary:
+      "Google DeepMind introduced Humanity’s First Exam, 544 simple text and image prompts across 20 basic capabilities, designed to test whether models answer ordinary questions consistently across repeated attempts and small variations. Google says frontier models have improved significantly on it over six months, and it is running a Kaggle competition through December 15 for people to submit everyday questions that models still get wrong.",
+    source: "Google",
+    url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+    image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-1440x810.png",
+    learn: { course: "evaluate-and-use-ai-responsibly", lesson: "evals-you-can-trust" },
+  },
   {
     date: "2026-11-05",
     category: "models",
