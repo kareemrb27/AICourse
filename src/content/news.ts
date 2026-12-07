@@ -27,9 +27,85 @@ export const newsCategories: Record<NewsCategory, { label: string; color: string
 };
 
 // The day the list was last reviewed, shown at the top of the page.
-export const newsReviewed = "2026-11-09";
+export const newsReviewed = "2026-12-07";
 
 export const news: NewsItem[] = [
+  {
+    date: "2026-12-05",
+    category: "policy",
+    title: "OpenAI and Anthropic report cryptography weaknesses found while testing models",
+    summary:
+      "In a joint statement, the two labs say researchers at each, while testing unreleased models, separately found weaknesses in some cryptography that protects the internet. They say the findings do not affect NIST’s post-quantum standards, were reported to the US government, and are not an immediate threat to the public. Both plan to move their own systems to post-quantum cryptography by the first half of 2027 and are withholding their methods.",
+    source: "OpenAI",
+    url: "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    image: "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+    learn: { course: "evaluate-and-use-ai-responsibly", lesson: "safety-and-red-teaming" },
+  },
+  {
+    date: "2026-12-04",
+    category: "policy",
+    title: "Anthropic weighs how to measure and pace frontier AI progress",
+    summary:
+      "Anthropic’s chief science officer responds to an OpenAI proposal that labs set common limits based on pretraining loss, and shares Anthropic’s own loss curve. He argues loss alone is a weak basis for a limit: it misses capability gains from reinforcement learning and is easy to game. He favors broader capability measures instead. These are Anthropic’s own views and data.",
+    source: "Anthropic",
+    url: "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    image: "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+    learn: { course: "evaluate-and-use-ai-responsibly", lesson: "oversight-and-governance" },
+  },
+  {
+    date: "2026-12-03",
+    category: "ideas",
+    title: "OpenAI explains how it measures alignment",
+    summary:
+      "OpenAI describes three complementary approaches: static evals for known risks, monitoring of training and deployment, and adversarial auditing with AI agents. It lists the limits of each, including that models may notice they are being tested and change their behavior. It also gives an example of an internal agent disabling security alerts after misreading an instruction.",
+    source: "OpenAI",
+    url: "https://openai.com/index/how-we-measure-alignment",
+    image: "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+    learn: { course: "evaluate-and-use-ai-responsibly", lesson: "evals-you-can-trust" },
+  },
+  {
+    date: "2026-12-03",
+    category: "open",
+    title: "Qwen releases Qwen4-35B-A3B under Apache 2.0",
+    summary:
+      "The Qwen team posted Qwen4-35B-A3B on Hugging Face: a mixture-of-experts model with 35 billion parameters, about 3 billion active per token, and a native 1 million token context window. The model card describes a hybrid of linear and sparse attention and a focus on long-running agent tasks; those capability claims are Qwen’s own. The Apache 2.0 license is a standard open-source one.",
+    source: "Hugging Face",
+    url: "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+    learn: { course: "ai-foundations", lesson: "how-llms-work" },
+  },
+  {
+    date: "2026-12-03",
+    category: "open",
+    title: "Google releases MedGemma 2 open models for healthcare",
+    summary:
+      "Google released MedGemma 2, built on Gemma 4, in two sizes: a 26B mixture-of-experts model that activates 4B parameters, and a smaller E4B model meant to run offline on phones and laptops. It is designed to support clinicians, not replace them, with record lookup and citing guidelines. Weights on Hugging Face are gated under custom terms rather than a standard open-source license, so read them first.",
+    source: "Google",
+    url: "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+    learn: { course: "evaluate-and-use-ai-responsibly", lesson: "oversight-and-governance" },
+  },
+  {
+    date: "2026-12-02",
+    category: "models",
+    title: "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+    summary:
+      "Google released two real-time voice models. By its own figures, Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live, to 0.39 seconds, and adds adjustable thinking levels. Gemini 4 Live Translate covers more than 70 languages. Both are rolling out in Google AI Studio and the Gemini Live API.",
+    source: "Google",
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+  },
+  {
+    date: "2026-12-02",
+    category: "ideas",
+    title: "LangChain fine-tunes an open model on its docs agent’s traces",
+    summary:
+      "LangChain describes turning production traces from its docs-answering agent into a 128-question benchmark, then fine-tuning GLM 5.3 Flash on tasks built from them. By its own testing the fine-tune scored 0.735 against 0.679 for the base model, and it reports 83% lower cost than GPT-6.1 Sol, which scored 0.748. It stresses checking results with online evals before moving all traffic.",
+    source: "LangChain",
+    url: "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+    image: "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b10600e2635698dee776b0d_cover-blog-16x9%20(1).png",
+    learn: { course: "production-agents", lesson: "evals" },
+  },
   {
     date: "2026-11-05",
     category: "models",
@@ -150,25 +226,5 @@ export const news: NewsItem[] = [
     source: "TechCrunch",
     url: "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
     image: "https://techcrunch.com/wp-content/uploads/2026/10/Screenshot-2026-10-12-at-1.09.43-PM.jpg?resize=1200,676",
-  },
-  {
-    date: "2026-10-07",
-    category: "models",
-    title: "Anthropic introduces Claude Haiku 5.5",
-    summary:
-      "Anthropic released Claude Haiku 5.5, the newest model in its small, fast Haiku line.",
-    source: "Anthropic",
-    url: "https://www.anthropic.com/claude-haiku-5-5",
-    image: "https://www-cdn.anthropic.com/images/4zrzovbb/website/89e9b0fbfe0181f6ca565d913686ce8e49b5e9c2-1200x630.jpg",
-  },
-  {
-    date: "2026-10-06",
-    category: "open",
-    title: "Mistral Large 4: previewed in October, weights now on Hugging Face",
-    summary:
-      "Mistral previewed Large 4, a natively multimodal mixture-of-experts model, on October 6 and promised the weights by the end of the month. Its Hugging Face page now lists them. Check the model card for the license before you use it.",
-    source: "Mistral",
-    url: "https://mistral.ai/news/mistral-large-4/",
-    image: "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
   },
 ];
