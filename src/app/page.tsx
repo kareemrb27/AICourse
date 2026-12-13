@@ -5,10 +5,12 @@ import { FeaturedVideos } from "@/components/featured-videos";
 import { NewsTeaser } from "@/components/news-teaser";
 import { TrendingTopics } from "@/components/trending-topics";
 import { ResumeBanner } from "@/components/resume-banner";
+import { SkillsSlides } from "@/components/skills-slides";
 import { courses, totalMinutes } from "@/content/courses";
 import { featuredVideos } from "@/content/featured";
 import { pathStages } from "@/content/path";
 import { getNews, getNewsTeaser } from "@/lib/news";
+import { getSkillSlides } from "@/lib/skills";
 import { getTrending } from "@/lib/trending";
 
 const stageColors = ["#10b981", "#38bdf8", "#a78bfa", "#fbbf24"];
@@ -142,6 +144,8 @@ export default function Home() {
           lessons: c.lessons.map((l) => ({ slug: l.slug, title: l.title })),
         }))}
       />
+
+      <SkillsSlides slides={getSkillSlides()} />
 
       <section className="border-x border-t border-line px-6 py-12 sm:px-12">
         <div className="flex flex-wrap items-end justify-between gap-4">
