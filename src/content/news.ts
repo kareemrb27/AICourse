@@ -27,9 +27,51 @@ export const newsCategories: Record<NewsCategory, { label: string; color: string
 };
 
 // The day the list was last reviewed, shown at the top of the page.
-export const newsReviewed = "2026-11-09";
+export const newsReviewed = "2026-12-14";
 
 export const news: NewsItem[] = [
+  {
+    date: "2026-12-11",
+    category: "models",
+    title: "OpenAI releases GPT-6.3 Astra",
+    summary:
+      "OpenAI released GPT-6.3 Astra as its new flagship model. It can take in audio and video directly rather than through transcripts and still frames, and adds a “persistent mode” in Codex and the Responses API that lets it work on one request for hours. API prices are unchanged from GPT-6.2 Astra; the benchmark comparisons are OpenAI’s own.",
+    source: "OpenAI",
+    url: "https://openai.com/index/introducing-gpt-6-3-astra",
+    image: "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+    learn: { course: "agents-fundamentals", lesson: "planning-and-memory" },
+  },
+  {
+    date: "2026-12-10",
+    category: "policy",
+    title: "Anthropic raises its misalignment and AI R&D risk ratings",
+    summary:
+      "Anthropic published two updates to its August 2026 Risk Report. It now rates catastrophic misalignment risk “low” but higher than in August, and AI R&D automation risk “uncertain” rather than “low”. It says it has delayed pretraining of its next frontier model until January while it works on security and alignment. These are Anthropic’s own assessments.",
+    source: "Anthropic",
+    url: "https://www.anthropic.com/news/risk-report-updates",
+    image: "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+    learn: { course: "evaluate-and-use-ai-responsibly", lesson: "oversight-and-governance" },
+  },
+  {
+    date: "2026-12-10",
+    category: "policy",
+    title: "Google’s SynthID Detector now reads C2PA content credentials",
+    summary:
+      "Google says SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials as well as SynthID watermarks from Google and partners such as OpenAI, NVIDIA and Apple. Google Cloud also made its Verify AI API generally available for images. Both are tools for checking where AI-generated media came from.",
+    source: "Google",
+    url: "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+  },
+  {
+    date: "2026-12-09",
+    category: "policy",
+    title: "OpenAI estimates the water and power behind a ChatGPT query",
+    summary:
+      "OpenAI published its own estimate, based on real requests and data-center records from July 2026, of the electricity and water used to answer ChatGPT and Codex queries. It reports a median query at 0.33 watt-hours, with usage depending heavily on the task, and publishes a technical report with its methods and limits. It is a company self-study, so treat the figures as OpenAI’s.",
+    source: "OpenAI",
+    url: "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    image: "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+  },
   {
     date: "2026-11-05",
     category: "models",
@@ -120,55 +162,5 @@ export const news: NewsItem[] = [
     source: "Anthropic",
     url: "https://www.anthropic.com/news/s1-sec",
     image: "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-  },
-  {
-    date: "2026-10-17",
-    category: "open",
-    title: "DeepSeek posts V4.1-Flash-1017",
-    summary:
-      "DeepSeek added a dated update to its open V4.1-Flash model on Hugging Face. Dated checkpoints like this are how many labs ship small improvements to open models between big releases.",
-    source: "Hugging Face",
-    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1017.png",
-  },
-  {
-    date: "2026-10-15",
-    category: "open",
-    title: "Meta opens the weights of Muse Spark",
-    summary:
-      "Press reports say Meta released Muse Spark Open, an open-weight model of about 816 billion parameters with a 1 million token context window. It uses Meta’s own Muse Model License rather than a standard open-source one, so read the terms before building on it.",
-    source: "The Batch",
-    url: "https://www.deeplearning.ai/the-batch/meta-releases-wonder-opens-spark/",
-    image: "https://charonhub.deeplearning.ai/content/images/2026/10/WONDER.png",
-  },
-  {
-    date: "2026-10-12",
-    category: "models",
-    title: "Meta releases its first frontier models, Muse Wonder",
-    summary:
-      "Meta’s Superintelligence Lab released Muse Wonder through its API and Muse Wonder Full for Muse Code subscribers. By Meta’s own testing they roughly match the top models from OpenAI and Anthropic, though those results are not independent.",
-    source: "TechCrunch",
-    url: "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
-    image: "https://techcrunch.com/wp-content/uploads/2026/10/Screenshot-2026-10-12-at-1.09.43-PM.jpg?resize=1200,676",
-  },
-  {
-    date: "2026-10-07",
-    category: "models",
-    title: "Anthropic introduces Claude Haiku 5.5",
-    summary:
-      "Anthropic released Claude Haiku 5.5, the newest model in its small, fast Haiku line.",
-    source: "Anthropic",
-    url: "https://www.anthropic.com/claude-haiku-5-5",
-    image: "https://www-cdn.anthropic.com/images/4zrzovbb/website/89e9b0fbfe0181f6ca565d913686ce8e49b5e9c2-1200x630.jpg",
-  },
-  {
-    date: "2026-10-06",
-    category: "open",
-    title: "Mistral Large 4: previewed in October, weights now on Hugging Face",
-    summary:
-      "Mistral previewed Large 4, a natively multimodal mixture-of-experts model, on October 6 and promised the weights by the end of the month. Its Hugging Face page now lists them. Check the model card for the license before you use it.",
-    source: "Mistral",
-    url: "https://mistral.ai/news/mistral-large-4/",
-    image: "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
   },
 ];
