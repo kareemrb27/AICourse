@@ -11,7 +11,7 @@ export default function About() {
   return (
     <main id="main" className="mx-auto max-w-3xl px-6 py-16">
       <p className="label">About</p>
-      <h1 className="mt-3 text-5xl font-extrabold tracking-[-0.03em]">
+      <h1 className="mt-3 text-5xl font-semibold tracking-[-0.03em]">
         Knowledge should not cost $799
       </h1>
       <div className="prose-lesson mt-8">

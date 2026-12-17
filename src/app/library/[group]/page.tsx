@@ -38,7 +38,7 @@ export default async function LibraryGroupPage({
         <Link href="/#courses" className="label inline-flex min-h-11 items-center gap-2 hover:text-foreground">
           <span aria-hidden="true">←</span> Course library
         </Link>
-        <h1 className="mt-3 text-4xl font-extrabold leading-[1.05] tracking-[-0.03em] sm:text-5xl">
+        <h1 className="mt-3 text-4xl font-semibold leading-[1.05] tracking-[-0.03em] sm:text-5xl">
           {group.title}
         </h1>
         <p className="mt-4 max-w-xl text-base leading-7 text-muted">

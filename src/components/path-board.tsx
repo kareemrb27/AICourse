@@ -209,7 +209,7 @@ export function PathBoard({
                   complete
                     ? "border-accent bg-accent text-[#04231a]"
                     : isActive
-                      ? "border-accent bg-surface text-accent shadow-[0_0_0_5px_var(--accent-dim)]"
+                      ? "border-accent bg-surface text-accent"
                       : "border-line bg-surface text-muted"
                 }`}
               >

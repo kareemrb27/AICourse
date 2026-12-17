@@ -28,7 +28,7 @@ export function CopyCode({ text }: { text: string }) {
       <span role="status" className="text-xs text-muted">
         {status === "failed"
           ? "Select the code to copy manually."
-          : status === "copied" ? "Copied!" : ""}
+          : status === "copied" ? "Copied" : ""}
       </span>
       <button
         type="button"

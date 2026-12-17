@@ -14,7 +14,7 @@ export default function PathPage() {
         <p className="label inline-block rounded border border-accent/40 bg-accent-dim px-2 py-1 text-accent">
           Learning path
         </p>
-        <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-[-0.03em] sm:text-6xl">
+        <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-[-0.03em] sm:text-6xl">
           From curious to <span className="text-accent">AI solution designer</span>
         </h1>
         <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">

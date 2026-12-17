@@ -61,8 +61,7 @@ export default function Home() {
           decoding="async"
           className="pointer-events-none absolute inset-0 size-full object-cover opacity-80 [mask-image:linear-gradient(to_right,transparent_5%,black_55%)] max-lg:opacity-40 max-lg:[mask-image:linear-gradient(to_bottom,transparent_30%,black_90%)]"
         />
-        <div aria-hidden="true" className="hero-glow pointer-events-none absolute -right-32 -top-32 size-[520px] rounded-full bg-accent/[0.12] blur-3xl" />
-        <div aria-hidden="true" className="hero-glow hero-glow-alt pointer-events-none absolute -bottom-40 left-1/4 size-[420px] rounded-full bg-violet-500/[0.10] blur-3xl" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-32 size-[520px] rounded-full bg-accent/[0.12] blur-3xl" />
         <div className="relative grid items-center gap-12 lg:grid-cols-[1.25fr_1fr] lg:gap-14">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent-dim px-3 py-1.5 font-mono text-xs text-emerald-300">

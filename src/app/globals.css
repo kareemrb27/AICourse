@@ -249,15 +249,7 @@ body {
   margin-top: 0.25rem;
 }
 
-/* Hero glow drifts slowly; stage steps take the color of their stage. */
-@keyframes drift {
-  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
-  50% { transform: translate3d(-30px, 24px, 0) scale(1.08); }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .hero-glow { animation: drift 16s ease-in-out infinite; }
-  .hero-glow-alt { animation-duration: 21s; animation-direction: reverse; }
-}
+/* Stage steps take the color of their stage. */
 .stage-dot {
   border-color: var(--c);
   color: var(--c);

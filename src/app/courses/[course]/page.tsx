@@ -73,7 +73,7 @@ export default async function CoursePage({
             <Link href={pathHref} className="inline-flex min-h-8 items-center font-mono text-xs tracking-wide text-muted hover:text-foreground">{pathLabel}</Link>
             <span className="rounded-full border border-accent/25 bg-accent-dim px-2.5 py-1 text-xs font-medium text-emerald-300">{course.level}</span>
           </div>
-          <h1 id="course-title" className="mt-5 text-3xl font-extrabold leading-[1.12] tracking-[-0.035em] sm:text-5xl">{course.title}</h1>
+          <h1 id="course-title" className="mt-5 text-3xl font-semibold leading-[1.12] tracking-[-0.035em] sm:text-5xl">{course.title}</h1>
           <p className="mt-5 text-base leading-7 text-[#b9b9c6] sm:text-lg sm:leading-8">{course.summary}</p>
 
           <dl className="mt-7 flex flex-wrap gap-x-8 gap-y-4 border-y border-line py-4">
